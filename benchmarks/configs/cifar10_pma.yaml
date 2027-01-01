@@ -1,0 +1,34 @@
+# CIFAR-10, 128 clients, 25% participation, 10,000 local SGD steps, with the
+# training setup of the FedLAMA reference implementation
+# (https://github.com/LMLS-Lab/FedLAMA). Create the partition file with
+#   python -m benchmarks.fedlama_partition --fedlama-dir <path to FedLAMA>
+dataset: cifar10
+partition: file
+partition_file: data/partitions/cifar10_fedlama.npz
+num_clients: 128
+model: resnet20_tf
+augment: true
+
+participation: 0.25
+weighting: uniform
+momentum_state: slot
+batch_size: 32
+momentum: 0.9
+weight_decay: 0.0002
+wd_mode: tf
+lr_schedule: step
+step_milestones: [0.5, 0.75]
+warmup_steps: 0
+seed: 0
+
+# Partial Model Averaging: 1/11 of the model averaged every local step, whole
+# model averaged at the end of each 110-step round.
+method: pma
+pma_tau: 11
+sync_every: 1
+round_end_sync: true
+total_steps: 10010
+local_steps: 110
+lr: 0.2
+eval_every_steps: 110
+eval_avg_every_steps: 10

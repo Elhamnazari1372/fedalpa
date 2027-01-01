@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+data/
+benchmarks/results/
+*.pdf
+TASK.md
+/results/
+/result/
+/task.me

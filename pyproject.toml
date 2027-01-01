@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fedalpa"
+version = "0.1.0"
+description = "FedALPA: federated learning via adaptive layer-wise partial aggregation (PyTorch)"
+readme = "README.md"
+authors = [{ name = "Elham Nazari" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1"]
+
+[project.optional-dependencies]
+bench = ["torchvision", "pyyaml", "matplotlib"]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"

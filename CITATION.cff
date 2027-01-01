@@ -1,0 +1,67 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the FedALPA paper below."
+title: "FedALPA: PyTorch implementation"
+type: software
+license: MIT
+authors:
+  - family-names: Nazari
+    given-names: Elham
+preferred-citation:
+  type: article
+  title: "FedALPA: Federated learning via adaptive layer-wise partial aggregation"
+  authors:
+    - family-names: Nazari
+      given-names: Elham
+    - family-names: Ahmadzadeh
+      given-names: Mohammad Reza
+  journal: "Information Sciences"
+  volume: 761
+  start: 124149
+  year: 2027
+  doi: "10.1016/j.ins.2026.124149"
+references:
+  - type: conference-paper
+    title: "Communication-Efficient Learning of Deep Networks from Decentralized Data"
+    authors:
+      - family-names: McMahan
+        given-names: H. Brendan
+      - family-names: Moore
+        given-names: Eider
+      - family-names: Ramage
+        given-names: Daniel
+      - family-names: Hampson
+        given-names: Seth
+      - family-names: Agüera y Arcas
+        given-names: Blaise
+    collection-title: "Proceedings of the 20th International Conference on Artificial Intelligence and Statistics"
+    volume: 54
+    start: 1273
+    end: 1282
+    year: 2017
+  - type: article
+    title: "Partial Model Averaging in Federated Learning: Performance Guarantees and Benefits"
+    authors:
+      - family-names: Lee
+        given-names: Sunwoo
+      - family-names: Sahu
+        given-names: Anit Kumar
+      - family-names: He
+        given-names: Chaoyang
+      - family-names: Avestimehr
+        given-names: Salman
+    journal: "arXiv preprint arXiv:2201.03789"
+    year: 2022
+  - type: conference-paper
+    title: "Layer-Wise Adaptive Model Aggregation for Scalable Federated Learning"
+    authors:
+      - family-names: Lee
+        given-names: Sunwoo
+      - family-names: Zhang
+        given-names: Tuo
+      - family-names: Avestimehr
+        given-names: Salman
+    collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+    volume: 37
+    start: 8491
+    end: 8499
+    year: 2023
